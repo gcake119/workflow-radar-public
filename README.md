@@ -18,6 +18,43 @@ pnpm workflow-radar
 pnpm wfr
 ```
 
+## 安裝全域 `wfr` 指令
+
+如果你希望在任何終端機位置都能直接輸入 `wfr` 啟動 Workflow Radar，先在 repo 根目錄執行：
+
+```bash
+bash scripts/install-wfr.sh
+```
+
+安裝後可直接啟動：
+
+```bash
+wfr
+```
+
+或使用完整指令：
+
+```bash
+workflow-radar
+```
+
+安裝腳本會建立：
+
+- `~/.local/bin/wfr`
+- `~/.local/bin/workflow-radar`
+
+如果終端機找不到 `wfr`，請確認 `~/.local/bin` 在 PATH 內：
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+解除安裝：
+
+```bash
+rm ~/.local/bin/wfr ~/.local/bin/workflow-radar
+```
+
 預設 API 與前端位址：
 
 - API：`http://127.0.0.1:8787`

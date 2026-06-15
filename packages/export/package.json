@@ -1,0 +1,16 @@
+{
+  "name": "@workflow-radar/export",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@workflow-radar/shared": "workspace:*",
+    "@workflow-radar/workflow-core": "workspace:*"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./src/index": "./src/index.ts"
+  }
+}

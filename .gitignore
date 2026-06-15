@@ -1,0 +1,50 @@
+node_modules
+.DS_Store
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs and diagnostics
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build and test output
+dist
+coverage
+.vite
+.vitest
+*.tsbuildinfo
+playwright-report/
+blob-report/
+test-results/
+
+# Package manager cache
+.pnpm-store
+
+# Local runtime data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+**/.workflow-radar-e2e/
+**/.workflow-radar/
+
+# Local tool state
+.spectra/
+openspec/.vector-search.db*
+.codebase-memory/
+
+# Scratch files
+.tmp.patch.diff
+tmp-check.mjs

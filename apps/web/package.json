@@ -1,0 +1,27 @@
+{
+  "name": "@workflow-radar/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.html",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "lint": "tsc --noEmit",
+    "e2e": "playwright test",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/test-utils": "^2.4.6",
+    "@playwright/test": "^1.51.1",
+    "jsdom": "^26.0.0",
+    "vitest": "^3.2.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.2.3"
+  }
+}

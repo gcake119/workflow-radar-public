@@ -1,0 +1,12 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`mermaid export > generates flowchart TD with labeled decision edges 1`] = `
+"flowchart TD
+  n0["開始"]
+  n1["檢查收據是否完整？"]
+  n2["補件確認"]
+  n3["結案"]
+  n0 -->|start| n1
+  n1 -->|否| n2
+  n1 -->|是| n3"
+`;

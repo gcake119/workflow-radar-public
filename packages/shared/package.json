@@ -1,0 +1,12 @@
+{
+  "name": "@workflow-radar/shared",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "./src/types.ts",
+  "exports": {
+    ".": "./src/types.ts",
+    "./src/types": "./src/types.ts"
+  }
+}

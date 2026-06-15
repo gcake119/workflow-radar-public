@@ -1,0 +1,30 @@
+{
+  "name": "workflow-radar",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Workflow Radar local-first MVP workspace",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.11.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "scripts/*"
+  ],
+  "scripts": {
+    "lint": "pnpm -r run lint",
+    "test": "pnpm -r run test",
+    "build": "pnpm -r run build",
+    "dev": "pnpm --dir scripts/workflow-radar run start",
+    "test:e2e": "pnpm --dir apps/web e2e",
+    "workflow-radar": "pnpm --dir scripts/workflow-radar run start",
+    "wfr": "pnpm --dir scripts/workflow-radar run start"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.4",
+    "node-gyp": "^13.0.0",
+    "tsx": "^4.20.1",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.1"
+  }
+}
